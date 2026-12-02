@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS devflow_db;
+USE devflow_db;
+
+CREATE TABLE IF NOT EXISTS projetos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  codigo VARCHAR(20) NOT NULL UNIQUE,
+  titulo VARCHAR(100) NOT NULL,
+  descricao VARCHAR(140) NOT NULL,
+  orcamento DECIMAL(10,2) NOT NULL,
+  chave_acesso VARCHAR(50) NOT NULL
+);
