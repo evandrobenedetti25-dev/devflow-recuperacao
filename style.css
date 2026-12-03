@@ -72,7 +72,10 @@ button:disabled {
   color: #b00020;
 }
 
-/* Tarja de alerta */
+#mensagem.ok {
+  color: #2e7d32;
+}
+
 #alerta {
   display: none;
   margin-top: 8px;
@@ -86,7 +89,6 @@ button:disabled {
   display: block;
 }
 
-/* Barra de força da chave */
 #barra {
   height: 8px;
   margin-top: 8px;
@@ -113,7 +115,6 @@ button:disabled {
   background: #43a047;
 }
 
-/* Tabela */
 .tabela-scroll {
   overflow-x: auto;
 }
@@ -129,7 +130,6 @@ th, td {
   text-align: left;
 }
 
-/* Pomodoro */
 #visor {
   font-size: 48px;
   font-weight: bold;
@@ -137,7 +137,6 @@ th, td {
   padding: 16px;
 }
 
-/* Modo escuro */
 body.modo-escuro {
   background: #121212;
   color: #eee;
@@ -160,11 +159,17 @@ body.modo-escuro textarea {
   border: 1px solid #555;
 }
 
+body.modo-escuro #mensagem {
+  color: #ef9a9a;
+}
+
+body.modo-escuro #mensagem.ok {
+  color: #81c784;
+}
+
 @media (max-width: 600px) {
   header {
     flex-direction: column;
     gap: 8px;
   }
 }
-
-
