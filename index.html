@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DevFlow</h1>
+    <button id="btnTema" type="button">Ativar Escuro</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Orçamento</h2>
+      <p>Limite: R$ <span id="limite">5000.00</span></p>
+      <p>Total alocado: R$ <span id="total">0.00</span></p>
+      <p>Saldo disponível: R$ <span id="saldo">5000.00</span></p>
+      <div id="alerta">Atenção: 80% ou mais do orçamento já foi alocado!</div>
+    </section>
+
+    <section>
+      <h2>Projeto</h2>
+      <p id="mensagem"></p>
+
+      <form id="formProjeto">
+        <input type="hidden" id="projetoId">
+
+        <label for="codigo">Código</label>
+        <input type="text" id="codigo" maxlength="20" placeholder="PRJ-001" required>
+
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" maxlength="100" required>
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" rows="3"></textarea>
+        <small id="contador">Restam 140 caracteres</small>
+
+        <label for="orcamento">Orçamento (R$)</label>
+        <input type="number" id="orcamento" step="0.01" required>
+        <small id="avisoOrcamento"></small>
+
+        <label for="chave">Chave de acesso</label>
+        <div class="linha">
+          <input type="password" id="chave" maxlength="50" required>
+          <button type="button" id="btnOlho">👁</button>
+        </div>
+        <div id="barra"><div id="forca"></div></div>
+
+        <div class="linha">
+          <button type="submit" id="btnSalvar">Salvar</button>
+          <button type="button" id="btnCancelar">Limpar</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Projetos cadastrados</h2>
+      <div class="tabela-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Título</th>
+              <th>Descrição</th>
+              <th>Orçamento</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tabelaProjetos"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Foco (Pomodoro)</h2>
+      <div id="visor">25:00</div>
+      <div class="linha">
+        <button type="button" class="btn-tempo" data-minutos="25">25 min</button>
+        <button type="button" class="btn-tempo" data-minutos="1">1 min (teste)</button>
+      </div>
+      <div class="linha">
+        <button type="button" id="btnIniciar">Iniciar</button>
+        <button type="button" id="btnPausar">Pausar</button>
+        <button type="button" id="btnReiniciar">Reiniciar</button>
+      </div>
+      <p>Ciclos concluídos: <span id="ciclos">0</span></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

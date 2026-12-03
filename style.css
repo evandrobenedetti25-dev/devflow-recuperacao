@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f2f2;
+  color: #222;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #1e3a5f;
+  color: #fff;
+}
+
+h1, h2 {
+  margin: 0;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+section {
+  background: #fff;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.linha {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.linha input {
+  flex: 1;
+}
+
+#mensagem {
+  font-weight: bold;
+  color: #b00020;
+}
+
+/* Tarja de alerta */
+#alerta {
+  display: none;
+  margin-top: 8px;
+  padding: 10px;
+  background: #ffe0b2;
+  border: 1px solid #e65100;
+  color: #7a2e00;
+}
+
+#alerta.visivel {
+  display: block;
+}
+
+/* Barra de força da chave */
+#barra {
+  height: 8px;
+  margin-top: 8px;
+  background: #ddd;
+}
+
+#forca {
+  height: 100%;
+  width: 0;
+}
+
+#forca.fraca {
+  width: 33%;
+  background: #e53935;
+}
+
+#forca.media {
+  width: 66%;
+  background: #fbc02d;
+}
+
+#forca.forte {
+  width: 100%;
+  background: #43a047;
+}
+
+/* Tabela */
+.tabela-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+/* Pomodoro */
+#visor {
+  font-size: 48px;
+  font-weight: bold;
+  text-align: center;
+  padding: 16px;
+}
+
+/* Modo escuro */
+body.modo-escuro {
+  background: #121212;
+  color: #eee;
+}
+
+body.modo-escuro section {
+  background: #1e1e1e;
+  border-color: #444;
+}
+
+body.modo-escuro th,
+body.modo-escuro td {
+  border-color: #444;
+}
+
+body.modo-escuro input,
+body.modo-escuro textarea {
+  background: #2a2a2a;
+  color: #eee;
+  border: 1px solid #555;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
