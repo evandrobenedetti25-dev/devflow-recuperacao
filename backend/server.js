@@ -10,7 +10,8 @@ const db = mysql.createPool({
   host: 'localhost',
   user: 'root',
   password: '810421',
-  database: 'devflow_db'
+  database: 'devflow_db',
+  allowPublicKeyRetrieval: true
 });
 
 db.query('SELECT 1', (err) => {
